@@ -1,0 +1,44 @@
+name: Daily Remote BI Job Tracker
+
+on:
+  schedule:
+    # Runs daily at 11:00 UTC (08:00 AM BRT)
+    - cron: "0 11 * * *"
+  workflow_dispatch: # Adds a manual "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  run-etl-and-ats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run ETL and AI ATS Evaluation pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python src/main.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.db data/exports/jobs.csv data/exports/job_skills.csv
+          if git diff --staged --quiet; then
+            echo "No new data changes to commit."
+          else
+            git commit -m "data: daily remote BI jobs & AI ATS update"
+            git push origin main
+          fi
