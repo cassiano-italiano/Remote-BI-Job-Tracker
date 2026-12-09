@@ -1,6 +1,6 @@
 from ai_evaluator import evaluate_unscored_jobs
 from extract import extract_all_jobs
-from load import export_csvs_for_powerbi, load_jobs_to_sqlite
+from load import DB_PATH, export_csvs_for_powerbi, load_jobs_to_sqlite  # <-- 1. Added DB_PATH
 from transform import transform_jobs
 
 
@@ -22,6 +22,11 @@ def run_pipeline() -> None:
         stats = load_jobs_to_sqlite(clean_jobs, job_skills)
     else:
         print("[WARN] No target jobs returned from APIs. Continuing to AI & Export.")
+
+    # <-- 2. Put the 3-line check right here (4 spaces indent)
+    if not DB_PATH.exists():
+        print("[WARN] Database not initialized yet and no jobs fetched. Skipping Step 4.")
+        return
 
     print("\n=== [4/4] AI ATS EVALUATE & EXPORT: Scoring unseen jobs for Power BI ===")
     scored_count = evaluate_unscored_jobs()
