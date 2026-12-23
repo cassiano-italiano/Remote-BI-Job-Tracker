@@ -1,4 +1,5 @@
 ﻿source_job_id,skill,skill_category
+himalayas_https://himalayas.app/companies/accelint/jobs/sr-business-analyst,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/acosta-group/jobs/client-data-analyst-ii,Data-Driven Decisions,Domain Skill
 himalayas_https://himalayas.app/companies/addepto/jobs/full-stack-data-analyst-gcp-dbt-looker,AI / AI Agents,Hard Tool
 himalayas_https://himalayas.app/companies/addepto/jobs/full-stack-data-analyst-gcp-dbt-looker,Business Intelligence,Domain Skill
@@ -177,6 +178,10 @@ himalayas_https://himalayas.app/companies/caresource/jobs/business-analyst-iv,Pr
 himalayas_https://himalayas.app/companies/caresource/jobs/business-analyst-iv,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/caresource/jobs/operations-business-analyst-iii,Dashboards & Reporting,Domain Skill
 himalayas_https://himalayas.app/companies/caresource/jobs/operations-business-analyst-iii,"Risk, Control & GRC",Domain Skill
+himalayas_https://himalayas.app/companies/caresource/jobs/operations-business-analyst-iv,Business Analysis,Domain Skill
+himalayas_https://himalayas.app/companies/caresource/jobs/operations-business-analyst-iv,Dashboards & Reporting,Domain Skill
+himalayas_https://himalayas.app/companies/caresource/jobs/operations-business-analyst-iv,"Risk, Control & GRC",Domain Skill
+himalayas_https://himalayas.app/companies/caresource/jobs/operations-business-analyst-iv,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/casella-waste-systems-inc/jobs/customer-experience-performance-reporting-analyst,Business Intelligence,Domain Skill
 himalayas_https://himalayas.app/companies/casella-waste-systems-inc/jobs/customer-experience-performance-reporting-analyst,Dashboards & Reporting,Domain Skill
 himalayas_https://himalayas.app/companies/casella-waste-systems-inc/jobs/customer-experience-performance-reporting-analyst,Data Analysis,Domain Skill
@@ -369,6 +374,17 @@ himalayas_https://himalayas.app/companies/geico/jobs/data-analytics-engineer-ii,
 himalayas_https://himalayas.app/companies/geico/jobs/data-analytics-engineer-ii,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/geico/jobs/data-analytics-engineer-ii,Tableau,Hard Tool
 himalayas_https://himalayas.app/companies/geico/jobs/data-analytics-engineer-ii,dbt,Hard Tool
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Business Intelligence,Domain Skill
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,DAX,Hard Tool
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Data Analysis,Domain Skill
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Data Science,Domain Skill
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Data Visualization,Domain Skill
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Power BI,Hard Tool
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Python,Hard Tool
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,"Risk, Control & GRC",Domain Skill
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,SQL,Hard Tool
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,Tableau,Hard Tool
+himalayas_https://himalayas.app/companies/geico/jobs/principal-data-analytics-engineer,dbt,Hard Tool
 himalayas_https://himalayas.app/companies/geico/jobs/senior-data-analytics-engineer-ii,Business Intelligence,Domain Skill
 himalayas_https://himalayas.app/companies/geico/jobs/senior-data-analytics-engineer-ii,DAX,Hard Tool
 himalayas_https://himalayas.app/companies/geico/jobs/senior-data-analytics-engineer-ii,Data Analysis,Domain Skill
@@ -436,6 +452,16 @@ himalayas_https://himalayas.app/companies/guidehouse/jobs/senior-business-analys
 himalayas_https://himalayas.app/companies/health-care-service-corporation/jobs/enterprise-data-analyst-work-from-home,AI / AI Agents,Hard Tool
 himalayas_https://himalayas.app/companies/health-care-service-corporation/jobs/enterprise-data-analyst-work-from-home,Python,Hard Tool
 himalayas_https://himalayas.app/companies/health-care-service-corporation/jobs/enterprise-data-analyst-work-from-home,SQL,Hard Tool
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Business Intelligence,Domain Skill
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Dashboards & Reporting,Domain Skill
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Data Analysis,Domain Skill
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Data Science,Domain Skill
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Data-Driven Decisions,Domain Skill
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Power Automate,Hard Tool
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Power BI,Hard Tool
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,Python,Hard Tool
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,"Risk, Control & GRC",Domain Skill
+himalayas_https://himalayas.app/companies/humana/jobs/senior-business-intelligence-engineer,SQL,Hard Tool
 himalayas_https://himalayas.app/companies/improvado/jobs/senior-data-analyst-marketing-experience,Dashboards & Reporting,Domain Skill
 himalayas_https://himalayas.app/companies/improvado/jobs/senior-data-analyst-marketing-experience,Data Analysis,Domain Skill
 himalayas_https://himalayas.app/companies/improvado/jobs/senior-data-analyst-marketing-experience,Looker,Hard Tool
@@ -550,6 +576,12 @@ himalayas_https://himalayas.app/companies/lifted-an-upwork-company/jobs/141904-s
 himalayas_https://himalayas.app/companies/lockheed-martin-corporation/jobs/erp-business-analyst-e2,Business Analysis,Domain Skill
 himalayas_https://himalayas.app/companies/lockheed-martin-corporation/jobs/erp-business-analyst-e2,Dashboards & Reporting,Domain Skill
 himalayas_https://himalayas.app/companies/lockheed-martin-corporation/jobs/erp-business-analyst-e2,KPIs & Metrics,Domain Skill
+himalayas_https://himalayas.app/companies/lts-corporation/jobs/senior-business-analyst,Business Analysis,Domain Skill
+himalayas_https://himalayas.app/companies/lts-corporation/jobs/senior-business-analyst,Dashboards & Reporting,Domain Skill
+himalayas_https://himalayas.app/companies/lts-corporation/jobs/senior-business-analyst,Excel,Hard Tool
+himalayas_https://himalayas.app/companies/lts-corporation/jobs/senior-business-analyst,Power Automate,Hard Tool
+himalayas_https://himalayas.app/companies/lts-corporation/jobs/senior-business-analyst,Process Optimization,Domain Skill
+himalayas_https://himalayas.app/companies/lts-corporation/jobs/senior-business-analyst,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/magnit/jobs/head-of-business-intelligence-and-management-information,Business Intelligence,Domain Skill
 himalayas_https://himalayas.app/companies/magnit/jobs/head-of-business-intelligence-and-management-information,Dashboards & Reporting,Domain Skill
 himalayas_https://himalayas.app/companies/magnit/jobs/head-of-business-intelligence-and-management-information,Financial Analysis & Budgeting,Domain Skill
@@ -616,6 +648,13 @@ himalayas_https://himalayas.app/companies/necsws/jobs/business-intelligence-deve
 himalayas_https://himalayas.app/companies/necsws/jobs/business-intelligence-developer-consultant-728165550,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/neil-hoosier-associates-inc/jobs/mspic-business-analyst,Excel,Hard Tool
 himalayas_https://himalayas.app/companies/neil-hoosier-associates-inc/jobs/mspic-business-analyst,Stakeholder Management,Domain Skill
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,Dashboards & Reporting,Domain Skill
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,Data Analysis,Domain Skill
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,Data Science,Domain Skill
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,Data Visualization,Domain Skill
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,Python,Hard Tool
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,SQL,Hard Tool
+himalayas_https://himalayas.app/companies/newsela/jobs/educational-data-analyst,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/nimber/jobs/data-bi-engineer-python-sql-power-bi,Business Intelligence,Domain Skill
 himalayas_https://himalayas.app/companies/nimber/jobs/data-bi-engineer-python-sql-power-bi,DAX,Hard Tool
 himalayas_https://himalayas.app/companies/nimber/jobs/data-bi-engineer-python-sql-power-bi,Dashboards & Reporting,Domain Skill
@@ -789,6 +828,9 @@ himalayas_https://himalayas.app/companies/rvo-health/jobs/data-analyst,SQL,Hard 
 himalayas_https://himalayas.app/companies/rvo-health/jobs/data-analyst,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/rvo-health/jobs/data-analyst,Tableau,Hard Tool
 himalayas_https://himalayas.app/companies/rvo-health/jobs/data-analyst,dbt,Hard Tool
+himalayas_https://himalayas.app/companies/salescode-ai/jobs/business-aanalyst,AI / AI Agents,Hard Tool
+himalayas_https://himalayas.app/companies/salescode-ai/jobs/business-aanalyst,"Risk, Control & GRC",Domain Skill
+himalayas_https://himalayas.app/companies/salescode-ai/jobs/business-aanalyst,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/seidor/jobs/lead-business-analyst-near-site-brussels-luxembourg-european-commission,Business Analysis,Domain Skill
 himalayas_https://himalayas.app/companies/seidor/jobs/lead-business-analyst-near-site-brussels-luxembourg-european-commission,"Risk, Control & GRC",Domain Skill
 himalayas_https://himalayas.app/companies/seidor/jobs/lead-business-analyst-near-site-brussels-luxembourg-european-commission,Stakeholder Management,Domain Skill
@@ -958,6 +1000,9 @@ himalayas_https://himalayas.app/companies/verndale/jobs/data-analyst,SQL,Hard To
 himalayas_https://himalayas.app/companies/verndale/jobs/data-analyst,Stakeholder Management,Domain Skill
 himalayas_https://himalayas.app/companies/verndale/jobs/data-analyst,Tableau,Hard Tool
 himalayas_https://himalayas.app/companies/verndale/jobs/data-analyst,dbt,Hard Tool
+himalayas_https://himalayas.app/companies/ververica-gmbh/jobs/gtm-systems-and-data-analyst-m-f-d,Dashboards & Reporting,Domain Skill
+himalayas_https://himalayas.app/companies/ververica-gmbh/jobs/gtm-systems-and-data-analyst-m-f-d,Python,Hard Tool
+himalayas_https://himalayas.app/companies/ververica-gmbh/jobs/gtm-systems-and-data-analyst-m-f-d,SQL,Hard Tool
 himalayas_https://himalayas.app/companies/virtual-service-operations/jobs/reports-data-analyst,Business Analysis,Domain Skill
 himalayas_https://himalayas.app/companies/virtual-service-operations/jobs/reports-data-analyst,Business Intelligence,Domain Skill
 himalayas_https://himalayas.app/companies/virtual-service-operations/jobs/reports-data-analyst,Dashboards & Reporting,Domain Skill
